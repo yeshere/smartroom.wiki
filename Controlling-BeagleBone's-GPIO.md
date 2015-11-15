@@ -40,8 +40,13 @@ Reading the value from a digital INPUT pin (returns HIGH or LOW):
 
 Setting a pin for pulse-width modulation (PWM) with 50 percent duty cycle:
 
-`b.pinMode('P9_14', b.OUTPUT);'
+***
+
+
+`b.pinMode('P9_14', b.OUTPUT);`
 `b.analogWrite('P9_14', 0.5);`
+
 
 Reading the value from an analog INPUT pin (returns a value between 0 and 1):
 `b.analogRead('P9_40');`
+***
